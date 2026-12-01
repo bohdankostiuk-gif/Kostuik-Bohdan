@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: gamestore
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/gamestore}
+    username: ${SPRING_DATASOURCE_USERNAME:gamestore}
+    password: ${SPRING_DATASOURCE_PASSWORD:gamestore}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+    open-in-view: false
+
+server:
+  port: 8080
