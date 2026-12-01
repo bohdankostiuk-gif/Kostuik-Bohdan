@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-create-discounted-view
+      author: bohdankostiuk-gif
+      changes:
+        - createView:
+            viewName: games_discounted
+            replaceIfExists: true
+            selectQuery: "SELECT id, title, platform, price, poster_url FROM games WHERE price < 700 ORDER BY price ASC"
+
+  - changeSet:
+      id: 004-create-count-function
+      author: bohdankostiuk-gif
+      changes:
+        - createProcedure:
+            dbms: postgresql
+            procedureName: count_games_by_genre
+            procedureBody: |
+              CREATE OR REPLACE FUNCTION count_games_by_genre(p_genre text)
+              RETURNS bigint
+              LANGUAGE sql
+              AS $$
+                SELECT count(*) FROM games WHERE LOWER(genre) = LOWER(p_genre);
+              $$;
