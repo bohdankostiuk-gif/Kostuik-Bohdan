@@ -1,0 +1,175 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-games
+      author: bohdankostiuk-gif
+      changes:
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 1}
+              - column: {name: title, value: "S.T.A.L.K.E.R. 2: Heart of Chornobyl"}
+              - column: {name: studio, value: "GSC Game World"}
+              - column: {name: platform, value: "PC / Xbox Series X"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: price, valueNumeric: 1399.00}
+              - column: {name: poster_url, value: "/posters/stalker2.jpg"}
+              - column: {name: description, value: "Шутер від першої особи у відкритому світі Чорнобильської зони відчуження."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 2}
+              - column: {name: title, value: "Metro Exodus"}
+              - column: {name: studio, value: "4A Games"}
+              - column: {name: platform, value: "PC / PS5 / Xbox"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2019}
+              - column: {name: price, valueNumeric: 699.00}
+              - column: {name: poster_url, value: "/posters/metro-exodus.jpg"}
+              - column: {name: description, value: "Сюжетний шутер про подорож поїздом Аврора через постапокаліптичні землі."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 3}
+              - column: {name: title, value: "The Witcher 3: Wild Hunt"}
+              - column: {name: studio, value: "CD Projekt Red"}
+              - column: {name: platform, value: "PC / PS5 / Switch"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2015}
+              - column: {name: price, valueNumeric: 729.00}
+              - column: {name: poster_url, value: "/posters/witcher3.jpg"}
+              - column: {name: description, value: "Рольова гра про відьмака Геральта з відкритим світом та нелінійними квестами."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 4}
+              - column: {name: title, value: "Hollow Knight"}
+              - column: {name: studio, value: "Team Cherry"}
+              - column: {name: platform, value: "PC / Switch / PS4"}
+              - column: {name: genre, value: "Метроїдванія"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2017}
+              - column: {name: price, valueNumeric: 325.00}
+              - column: {name: poster_url, value: "/posters/hollow-knight.jpg"}
+              - column: {name: description, value: "Двовимірний платформер із дослідженням підземного королівства Халлоунест."}
+              - column: {name: age_rating, value: "7+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 5}
+              - column: {name: title, value: "Cyberpunk 2077"}
+              - column: {name: studio, value: "CD Projekt Red"}
+              - column: {name: platform, value: "PC / PS5 / Xbox Series X"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: price, valueNumeric: 1099.00}
+              - column: {name: poster_url, value: "/posters/cyberpunk2077.jpg"}
+              - column: {name: description, value: "Екшн-RPG у футуристичному мегаполісі Найт-Сіті."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 6}
+              - column: {name: title, value: "Hades"}
+              - column: {name: studio, value: "Supergiant Games"}
+              - column: {name: platform, value: "PC / Switch / PS5"}
+              - column: {name: genre, value: "Roguelike"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: price, valueNumeric: 515.00}
+              - column: {name: poster_url, value: "/posters/hades.jpg"}
+              - column: {name: description, value: "Екшн-рогалик про втечу з підземного світу за мотивами грецької міфології."}
+              - column: {name: age_rating, value: "12+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 7}
+              - column: {name: title, value: "Elden Ring"}
+              - column: {name: studio, value: "FromSoftware"}
+              - column: {name: platform, value: "PC / PS5 / Xbox Series X"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: price, valueNumeric: 1799.00}
+              - column: {name: poster_url, value: "/posters/elden-ring.jpg"}
+              - column: {name: description, value: "Темне фентезі з відкритим світом та складними боями з босами."}
+              - column: {name: age_rating, value: "16+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 8}
+              - column: {name: title, value: "Baldur's Gate 3"}
+              - column: {name: studio, value: "Larian Studios"}
+              - column: {name: platform, value: "PC / PS5 / Xbox Series X"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: price, valueNumeric: 899.00}
+              - column: {name: poster_url, value: "/posters/bg3.jpg"}
+              - column: {name: description, value: "Покрокова рольова гра за правилами Dungeons and Dragons."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 9}
+              - column: {name: title, value: "Red Dead Redemption 2"}
+              - column: {name: studio, value: "Rockstar Games"}
+              - column: {name: platform, value: "PC / PS4 / Xbox"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: price, valueNumeric: 899.00}
+              - column: {name: poster_url, value: "/posters/rdr2.jpg"}
+              - column: {name: description, value: "Історія про банду Ван дер Лінде наприкінці епохи Дикого Заходу."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 10}
+              - column: {name: title, value: "God of War"}
+              - column: {name: studio, value: "Santa Monica Studio"}
+              - column: {name: platform, value: "PC / PS4 / PS5"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: price, valueNumeric: 1199.00}
+              - column: {name: poster_url, value: "/posters/gow.jpg"}
+              - column: {name: description, value: "Подорож Кратоса та Атрея світом скандинавської міфології."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 11}
+              - column: {name: title, value: "Doom Eternal"}
+              - column: {name: studio, value: "id Software"}
+              - column: {name: platform, value: "PC / PS5 / Xbox"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: price, valueNumeric: 999.00}
+              - column: {name: poster_url, value: "/posters/doom-eternal.jpg"}
+              - column: {name: description, value: "Динамічний шутер від першої особи з битвами проти демонів."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 12}
+              - column: {name: title, value: "Disco Elysium"}
+              - column: {name: studio, value: "ZA/UM"}
+              - column: {name: platform, value: "PC / PS5 / Switch"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2019}
+              - column: {name: price, valueNumeric: 479.00}
+              - column: {name: poster_url, value: "/posters/disco-elysium.jpg"}
+              - column: {name: description, value: "Детективна рольова гра з акцентом на діалоги та вибір гравця."}
+              - column: {name: age_rating, value: "18+"}
+        - sql:
+            sql: "ALTER TABLE games ALTER COLUMN id RESTART WITH 13"

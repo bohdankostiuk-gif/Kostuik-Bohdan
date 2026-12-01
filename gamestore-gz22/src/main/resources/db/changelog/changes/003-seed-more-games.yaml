@@ -1,0 +1,63 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-seed-more-games
+      author: bohdankostiuk-gif
+      changes:
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 13}
+              - column: {name: title, value: "Celeste"}
+              - column: {name: studio, value: "Maddy Makes Games"}
+              - column: {name: platform, value: "PC / Switch / PS4"}
+              - column: {name: genre, value: "Платформер"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: price, valueNumeric: 279.00}
+              - column: {name: poster_url, value: "/posters/celeste.jpg"}
+              - column: {name: description, value: "Точний платформер про сходження на гору Селеста."}
+              - column: {name: age_rating, value: "7+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 14}
+              - column: {name: title, value: "Portal 2"}
+              - column: {name: studio, value: "Valve"}
+              - column: {name: platform, value: "PC / Switch"}
+              - column: {name: genre, value: "Головоломка"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2011}
+              - column: {name: price, valueNumeric: 225.00}
+              - column: {name: poster_url, value: "/posters/portal2.jpg"}
+              - column: {name: description, value: "Головоломка від першої особи з портальною гарматою та кооперативом."}
+              - column: {name: age_rating, value: "12+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 15}
+              - column: {name: title, value: "Sekiro: Shadows Die Twice"}
+              - column: {name: studio, value: "FromSoftware"}
+              - column: {name: platform, value: "PC / PS4 / Xbox"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: format, value: "Disc"}
+              - column: {name: release_year, valueNumeric: 2019}
+              - column: {name: price, valueNumeric: 1599.00}
+              - column: {name: poster_url, value: "/posters/sekiro.jpg"}
+              - column: {name: description, value: "Екшн у сетингу феодальної Японії з акцентом на парирування."}
+              - column: {name: age_rating, value: "18+"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 16}
+              - column: {name: title, value: "Half-Life 2"}
+              - column: {name: studio, value: "Valve"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: format, value: "Digital"}
+              - column: {name: release_year, valueNumeric: 2004}
+              - column: {name: price, valueNumeric: 225.00}
+              - column: {name: poster_url, value: "/posters/hl2.jpg"}
+              - column: {name: description, value: "Класичний науково-фантастичний шутер у місті Сіті-17."}
+              - column: {name: age_rating, value: "16+"}
+        - sql:
+            sql: "ALTER TABLE games ALTER COLUMN id RESTART WITH 17"
