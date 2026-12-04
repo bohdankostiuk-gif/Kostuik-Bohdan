@@ -1,0 +1,151 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-games
+      author: bohdan
+      changes:
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 1}
+              - column: {name: title, value: "S.T.A.L.K.E.R. 2"}
+              - column: {name: developer, value: "GSC Game World"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 1399.00}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: image_url, value: "/img/stalker2.jpg"}
+              - column: {name: description, value: "Шутер про Чорнобильську зону"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 2}
+              - column: {name: title, value: "The Witcher 3"}
+              - column: {name: developer, value: "CD Projekt Red"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: platform, value: "PS5"}
+              - column: {name: price, valueNumeric: 699.00}
+              - column: {name: release_year, valueNumeric: 2015}
+              - column: {name: image_url, value: "/img/witcher3.jpg"}
+              - column: {name: description, value: "Рольова гра про відьмака Геральта"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 3}
+              - column: {name: title, value: "Metro Exodus"}
+              - column: {name: developer, value: "4A Games"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 599.00}
+              - column: {name: release_year, valueNumeric: 2019}
+              - column: {name: image_url, value: "/img/metro.jpg"}
+              - column: {name: description, value: "Сюжетний шутер про подорож на поїзді"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 4}
+              - column: {name: title, value: "Hollow Knight"}
+              - column: {name: developer, value: "Team Cherry"}
+              - column: {name: genre, value: "Платформер"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: price, valueNumeric: 325.00}
+              - column: {name: release_year, valueNumeric: 2017}
+              - column: {name: image_url, value: "/img/hk.jpg"}
+              - column: {name: description, value: "Інді-платформер про підземне королівство"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 5}
+              - column: {name: title, value: "Cyberpunk 2077"}
+              - column: {name: developer, value: "CD Projekt Red"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 1099.00}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: image_url, value: "/img/cp2077.jpg"}
+              - column: {name: description, value: "RPG про місто майбутнього"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 6}
+              - column: {name: title, value: "Hades"}
+              - column: {name: developer, value: "Supergiant Games"}
+              - column: {name: genre, value: "Roguelike"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 515.00}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: image_url, value: "/img/hades.jpg"}
+              - column: {name: description, value: "Рогалик за мотивами грецьких міфів"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 7}
+              - column: {name: title, value: "Elden Ring"}
+              - column: {name: developer, value: "FromSoftware"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: platform, value: "PS5"}
+              - column: {name: price, valueNumeric: 1799.00}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: image_url, value: "/img/eldenring.jpg"}
+              - column: {name: description, value: "Фентезі у відкритому світі зі складними босами"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 8}
+              - column: {name: title, value: "Baldur's Gate 3"}
+              - column: {name: developer, value: "Larian Studios"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 899.00}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: image_url, value: "/img/bg3.jpg"}
+              - column: {name: description, value: "Покрокова партійна рольова гра"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 9}
+              - column: {name: title, value: "Red Dead Redemption 2"}
+              - column: {name: developer, value: "Rockstar Games"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: platform, value: "PS5"}
+              - column: {name: price, valueNumeric: 899.00}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: image_url, value: "/img/rdr2.jpg"}
+              - column: {name: description, value: "Пригоди на Дикому Заході"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 10}
+              - column: {name: title, value: "God of War"}
+              - column: {name: developer, value: "Santa Monica"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: platform, value: "PS5"}
+              - column: {name: price, valueNumeric: 1199.00}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: image_url, value: "/img/gow.jpg"}
+              - column: {name: description, value: "Екшн за мотивами скандинавських міфів"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 11}
+              - column: {name: title, value: "Doom Eternal"}
+              - column: {name: developer, value: "id Software"}
+              - column: {name: genre, value: "Шутер"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 799.00}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: image_url, value: "/img/doom.jpg"}
+              - column: {name: description, value: "Швидкий шутер проти демонів"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 12}
+              - column: {name: title, value: "Terraria"}
+              - column: {name: developer, value: "Re-Logic"}
+              - column: {name: genre, value: "Пісочниця"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 229.00}
+              - column: {name: release_year, valueNumeric: 2011}
+              - column: {name: image_url, value: "/img/terraria.jpg"}
+              - column: {name: description, value: "Двовимірна пісочниця з крафтом і босами"}
+        - sql:
+            sql: "ALTER TABLE games ALTER COLUMN id RESTART WITH 13"

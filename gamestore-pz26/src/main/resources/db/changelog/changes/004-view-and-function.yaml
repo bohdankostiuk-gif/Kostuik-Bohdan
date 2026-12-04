@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-view-and-function
+      author: bohdan
+      changes:
+        - sql:
+            sql: "CREATE VIEW games_discounted AS SELECT * FROM games WHERE price < 700"
+        - sql:
+            splitStatements: false
+            sql: >-
+              CREATE OR REPLACE FUNCTION count_games_by_genre(p_genre varchar)
+              RETURNS bigint AS $$
+                SELECT count(*) FROM games WHERE lower(genre) = lower(p_genre);
+              $$ LANGUAGE sql;

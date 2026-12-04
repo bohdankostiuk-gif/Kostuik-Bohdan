@@ -1,0 +1,55 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-more-games
+      author: bohdan
+      changes:
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 13}
+              - column: {name: title, value: "Celeste"}
+              - column: {name: developer, value: "Maddy Makes Games"}
+              - column: {name: genre, value: "Платформер"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: price, valueNumeric: 279.00}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: image_url, value: "/img/celeste.jpg"}
+              - column: {name: description, value: "Платформер про підйом на гору"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 14}
+              - column: {name: title, value: "Stardew Valley"}
+              - column: {name: developer, value: "ConcernedApe"}
+              - column: {name: genre, value: "Симулятор"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 229.00}
+              - column: {name: release_year, valueNumeric: 2016}
+              - column: {name: image_url, value: "/img/stardew.jpg"}
+              - column: {name: description, value: "Симулятор ферми у невеликому містечку"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 15}
+              - column: {name: title, value: "Sekiro"}
+              - column: {name: developer, value: "FromSoftware"}
+              - column: {name: genre, value: "Екшн"}
+              - column: {name: platform, value: "PS5"}
+              - column: {name: price, valueNumeric: 1499.00}
+              - column: {name: release_year, valueNumeric: 2019}
+              - column: {name: image_url, value: "/img/sekiro.jpg"}
+              - column: {name: description, value: "Екшн про шинобі у середньовічній Японії"}
+        - insert:
+            tableName: games
+            columns:
+              - column: {name: id, valueNumeric: 16}
+              - column: {name: title, value: "Subnautica"}
+              - column: {name: developer, value: "Unknown Worlds"}
+              - column: {name: genre, value: "Виживання"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: price, valueNumeric: 599.00}
+              - column: {name: release_year, valueNumeric: 2018}
+              - column: {name: image_url, value: "/img/subnautica.jpg"}
+              - column: {name: description, value: "Виживання в океані на іншій планеті"}
+        - sql:
+            sql: "ALTER TABLE games ALTER COLUMN id RESTART WITH 17"
